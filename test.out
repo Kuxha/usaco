@@ -1,0 +1,457 @@
+
+i = 1
+s[i] = w
+curr  = w
+currBead  = 0
+maxBeads  = 0
+r = 0
+b = 0
+
+i = 2
+s[i] = w
+curr  = w
+currBead  = 0
+maxBeads  = 0
+r = 0
+b = 0
+
+i = 3
+s[i] = b
+curr  = b
+currBead  = 3
+maxBeads  = 3
+r = 0
+b = 1
+
+i = 4
+s[i] = b
+curr  = b
+currBead  = 3
+maxBeads  = 3
+r = 0
+b = 2
+
+i = 5
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 3
+r = 1
+b = 2
+
+i = 6
+s[i] = w
+curr  = r
+currBead  = 2
+maxBeads  = 3
+r = 1
+b = 2
+
+i = 7
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 3
+r = 2
+b = 2
+
+i = 8
+s[i] = b
+curr  = b
+currBead  = 5
+maxBeads  = 5
+r = 2
+b = 1
+
+i = 9
+s[i] = r
+curr  = r
+currBead  = 3
+maxBeads  = 5
+r = 1
+b = 1
+
+i = 10
+s[i] = b
+curr  = b
+currBead  = 2
+maxBeads  = 5
+r = 1
+b = 1
+
+i = 11
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 5
+r = 1
+b = 1
+
+i = 12
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 5
+r = 2
+b = 1
+
+i = 13
+s[i] = b
+curr  = b
+currBead  = 3
+maxBeads  = 5
+r = 2
+b = 1
+
+i = 14
+s[i] = r
+curr  = r
+currBead  = 3
+maxBeads  = 5
+r = 1
+b = 1
+
+i = 15
+s[i] = b
+curr  = b
+currBead  = 2
+maxBeads  = 5
+r = 1
+b = 1
+
+i = 16
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 5
+r = 1
+b = 1
+
+i = 17
+s[i] = w
+curr  = r
+currBead  = 2
+maxBeads  = 5
+r = 1
+b = 1
+
+i = 18
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 5
+r = 2
+b = 1
+
+i = 19
+s[i] = w
+curr  = r
+currBead  = 2
+maxBeads  = 5
+r = 2
+b = 1
+
+i = 20
+s[i] = w
+curr  = r
+currBead  = 2
+maxBeads  = 5
+r = 2
+b = 1
+
+i = 21
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 5
+r = 3
+b = 1
+
+i = 22
+s[i] = b
+curr  = b
+currBead  = 7
+maxBeads  = 7
+r = 3
+b = 1
+
+i = 23
+s[i] = w
+curr  = b
+currBead  = 7
+maxBeads  = 7
+r = 3
+b = 1
+
+i = 24
+s[i] = r
+curr  = r
+currBead  = 5
+maxBeads  = 7
+r = 1
+b = 1
+
+i = 25
+s[i] = w
+curr  = r
+currBead  = 5
+maxBeads  = 7
+r = 1
+b = 1
+
+i = 26
+s[i] = r
+curr  = r
+currBead  = 5
+maxBeads  = 7
+r = 2
+b = 1
+
+i = 27
+s[i] = r
+curr  = r
+currBead  = 5
+maxBeads  = 7
+r = 3
+b = 1
+
+i = 28
+s[i] = b
+curr  = b
+currBead  = 5
+maxBeads  = 7
+r = 3
+b = 1
+
+i = 0
+s[i] = w
+curr  = b
+currBead  = 5
+maxBeads  = 7
+r = 3
+b = 1
+
+i = 1
+s[i] = w
+curr  = b
+currBead  = 5
+maxBeads  = 7
+r = 3
+b = 1
+
+i = 2
+s[i] = w
+curr  = b
+currBead  = 5
+maxBeads  = 7
+r = 3
+b = 1
+
+i = 3
+s[i] = b
+curr  = b
+currBead  = 5
+maxBeads  = 7
+r = 3
+b = 2
+
+i = 4
+s[i] = b
+curr  = b
+currBead  = 5
+maxBeads  = 7
+r = 3
+b = 3
+
+i = 5
+s[i] = r
+curr  = r
+currBead  = 9
+maxBeads  = 9
+r = 1
+b = 3
+
+i = 6
+s[i] = w
+curr  = r
+currBead  = 9
+maxBeads  = 9
+r = 1
+b = 3
+
+i = 7
+s[i] = r
+curr  = r
+currBead  = 9
+maxBeads  = 9
+r = 2
+b = 3
+
+i = 8
+s[i] = b
+curr  = b
+currBead  = 6
+maxBeads  = 9
+r = 2
+b = 1
+
+i = 9
+s[i] = r
+curr  = r
+currBead  = 3
+maxBeads  = 9
+r = 1
+b = 1
+
+i = 10
+s[i] = b
+curr  = b
+currBead  = 2
+maxBeads  = 9
+r = 1
+b = 1
+
+i = 11
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 9
+r = 1
+b = 1
+
+i = 12
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 9
+r = 2
+b = 1
+
+i = 13
+s[i] = b
+curr  = b
+currBead  = 3
+maxBeads  = 9
+r = 2
+b = 1
+
+i = 14
+s[i] = r
+curr  = r
+currBead  = 3
+maxBeads  = 9
+r = 1
+b = 1
+
+i = 15
+s[i] = b
+curr  = b
+currBead  = 2
+maxBeads  = 9
+r = 1
+b = 1
+
+i = 16
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 9
+r = 1
+b = 1
+
+i = 17
+s[i] = w
+curr  = r
+currBead  = 2
+maxBeads  = 9
+r = 1
+b = 1
+
+i = 18
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 9
+r = 2
+b = 1
+
+i = 19
+s[i] = w
+curr  = r
+currBead  = 2
+maxBeads  = 9
+r = 2
+b = 1
+
+i = 20
+s[i] = w
+curr  = r
+currBead  = 2
+maxBeads  = 9
+r = 2
+b = 1
+
+i = 21
+s[i] = r
+curr  = r
+currBead  = 2
+maxBeads  = 9
+r = 3
+b = 1
+
+i = 22
+s[i] = b
+curr  = b
+currBead  = 7
+maxBeads  = 9
+r = 3
+b = 1
+
+i = 23
+s[i] = w
+curr  = b
+currBead  = 7
+maxBeads  = 9
+r = 3
+b = 1
+
+i = 24
+s[i] = r
+curr  = r
+currBead  = 5
+maxBeads  = 9
+r = 1
+b = 1
+
+i = 25
+s[i] = w
+curr  = r
+currBead  = 5
+maxBeads  = 9
+r = 1
+b = 1
+
+i = 26
+s[i] = r
+curr  = r
+currBead  = 5
+maxBeads  = 9
+r = 2
+b = 1
+
+i = 27
+s[i] = r
+curr  = r
+currBead  = 5
+maxBeads  = 9
+r = 3
+b = 1
+
+i = 28
+s[i] = b
+curr  = b
+currBead  = 5
+maxBeads  = 9
+r = 3
+b = 1
+9
